@@ -36,6 +36,7 @@ export default {
     'forgot': 'Alles gelöscht',
     'credit': 'Mit ❤️ gemacht von {link}',
     'nav.apps': 'Alle Apps',
+    'nav.privacy': 'Datenschutz',
     'settings.appearance': 'Darstellung', 'settings.system': 'System', 'settings.light': 'Hell', 'settings.dark': 'Dunkel',
     'controls': 'Anrufsteuerung',
     'ctl.mic': 'Mikrofon',
