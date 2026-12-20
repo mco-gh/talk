@@ -23,6 +23,7 @@ export default {
     'key.off': 'Añade una clave para traducir las voces',
     'privacy': 'El vídeo y el audio viajan directamente entre vuestros dos navegadores. Cuando la traducción está activada, la voz también se envía a la API Gemini de Google con tu clave. No se guarda nada fuera de este navegador.',
     'settings': 'Ajustes',
+    'github': 'Código fuente en GitHub',
     'settings.key': 'Clave de la API de Gemini',
     'settings.keyHelp': 'La traducción usa Gemini Live Translate de Google con tu propia clave. Basta con que uno de los dos tenga una. Se guarda en este navegador y solo se envía a Google.',
     'settings.getKey': 'Obtener una clave',

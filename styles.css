@@ -94,6 +94,9 @@ svg { fill: none; stroke: currentColor; stroke-width: 2; stroke-linecap: round; 
 }
 .icon-btn svg { inline-size: 22px; block-size: 22px; }
 .icon-btn:hover { background: var(--surface-2); }
+a.icon-btn { color: inherit; }
+.icon-btn .gh { fill: currentColor; stroke: none; }
+.top-actions { display: flex; gap: .5rem; }
 
 /* ── Lobby ── */
 .lobby { min-block-size: 100%; max-inline-size: 1080px; margin-inline: auto; padding: 20px clamp(16px, 4vw, 40px) 40px; }

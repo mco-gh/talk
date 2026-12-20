@@ -23,6 +23,7 @@ export default {
     'key.off': 'Füge einen Schlüssel hinzu, um Stimmen zu übersetzen',
     'privacy': 'Video und Ton gehen direkt zwischen euren beiden Browsern hin und her. Ist die Übersetzung an, wird die Sprache außerdem mit deinem Schlüssel an Googles Gemini-API gesendet. Gespeichert wird nur in diesem Browser.',
     'settings': 'Einstellungen',
+    'github': 'Quellcode auf GitHub',
     'settings.key': 'Gemini-API-Schlüssel',
     'settings.keyHelp': 'Die Übersetzung nutzt Googles Gemini Live Translate mit deinem eigenen Schlüssel. Es reicht, wenn eine Person von euch einen hat. Er bleibt in diesem Browser und wird nur an Google gesendet.',
     'settings.getKey': 'Schlüssel holen',

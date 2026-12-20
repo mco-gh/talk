@@ -25,6 +25,7 @@ export default {
     'key.off': 'Add a key to translate voices',
     'privacy': 'Video and audio travel straight between your two browsers. When translation is on, speech is also sent to Google’s Gemini API with your key. Nothing is saved anywhere but this browser.',
     'settings': 'Settings',
+    'github': 'Source code on GitHub',
     'settings.key': 'Gemini API key',
     'settings.keyHelp': 'Translation uses Google’s Gemini Live Translate with your own key. Only one of you needs a key. It is kept in this browser and sent only to Google.',
     'settings.getKey': 'Get a key',

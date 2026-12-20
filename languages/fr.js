@@ -23,6 +23,7 @@ export default {
     'key.off': 'Ajoutez une clé pour traduire les voix',
     'privacy': 'La vidéo et le son circulent directement entre vos deux navigateurs. Quand la traduction est active, la parole est aussi envoyée à l’API Gemini de Google avec votre clé. Rien n’est enregistré ailleurs que dans ce navigateur.',
     'settings': 'Réglages',
+    'github': 'Code source sur GitHub',
     'settings.key': 'Clé API Gemini',
     'settings.keyHelp': 'La traduction utilise Gemini Live Translate de Google avec votre propre clé. Une seule clé suffit pour vous deux. Elle reste dans ce navigateur et n’est envoyée qu’à Google.',
     'settings.getKey': 'Obtenir une clé',
