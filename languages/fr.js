@@ -5,6 +5,7 @@ export default {
   flag: '🇫🇷',
   hello: 'Bonjour !',
   strings: {
+    'prototype': 'Prototype',
     'tagline': 'Des appels vidéo où chacun parle votre langue.',
     'sub': 'Parlez dans votre langue. Votre ami vous entend dans la sienne, avec une voix qui ressemble à la vôtre.',
     'name.label': 'Votre prénom',

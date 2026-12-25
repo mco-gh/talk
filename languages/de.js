@@ -5,6 +5,7 @@ export default {
   flag: '🇩🇪',
   hello: 'Hallo!',
   strings: {
+    'prototype': 'Prototyp',
     'tagline': 'Videoanrufe, bei denen alle deine Sprache sprechen.',
     'sub': 'Sprich in deiner Sprache. Dein Gegenüber hört dich in seiner, mit einer Stimme, die wie deine klingt.',
     'name.label': 'Dein Name',

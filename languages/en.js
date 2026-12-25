@@ -7,6 +7,7 @@ export default {
   hello: 'Hello!',
   // engineCodes: { 'gemini-live': 'en' },  // only if an engine needs a different code
   strings: {
+    'prototype': 'Prototype',
     'tagline': 'Video calls where everyone speaks your language.',
     'sub': 'Talk in your own language. Your friend hears you in theirs, in a voice that sounds like you.',
     'name.label': 'Your name',
